@@ -17,7 +17,7 @@ The privacy policy for PDFGen is at <https://docs.newmediaxp.com/legal/privacy-p
 
 You can learn more about PDFGen at <https://www.newmediaxp.com/blog/article/pdfgen>
 
-Last updated: 7 November 2026
+Last updated: 10 November 2026
 
 ---
 
@@ -44,6 +44,7 @@ PDFGen is part of our website, and the website's own terms cover the rest of it:
 - **You're responsible for your files.** Only add files you have the right to use, and don't use PDFGen to break the law, for example to forge documents or to copy or change documents you have no right to.
 - **Keep your own copies.** Autosave keeps one project, in one browser. Your browser can delete it, for example when you clear its data, and some browsers do so on their own after a time. Export the projects you want to keep. We never have a copy, so we can't recover a lost project.
 - **Passwords.** PDFGen can protect the PDFs it makes with a password, using the PDF standard's encryption. We never have your password, so we can't recover it, and the PDF can't be opened without it.
+- **Restrictions.** PDFGen can ask PDF readers not to print, copy from or change a PDF. This is a request: some readers ignore it, and other apps can remove it, so don't rely on it to keep what is in a PDF safe.
 - **Check your PDFs.** Look over what PDFGen makes before you rely on it, for example before you print it or send an important document.
 
 ---
@@ -51,7 +52,7 @@ PDFGen is part of our website, and the website's own terms cover the rest of it:
 ## Our App
 
 - PDFGen belongs to NMX, except for the open-source parts below. Don't copy or republish it without our permission.
-- PDFGen uses open-source software that comes with its own licenses, which apply to those parts: PDF.js (Apache License 2.0, with image and color decoders under their own licenses), markdown-it (MIT License) and the SudokuGen library (MIT License).
+- PDFGen uses open-source software that comes with its own licenses, which apply to those parts: PDF.js (Apache License 2.0, with image and color decoders under their own licenses), markdown-it (MIT License), libheif with libde265 (GNU Lesser General Public License 3.0) and the SudokuGen library (MIT License).
 
 ---
 

@@ -82,7 +82,7 @@ We never see your card or other payment details. The store takes the payment. In
 
 **Your app data** (full accounts only)
 
-- What an app saves to your account so you can carry on from another device, for example your saved puzzles and settings in Shaolin Sudoku. Each app's privacy policy says what it saves.
+- What an app saves to your account so you can carry on from another device, for example your saved games and settings. Each app's privacy policy says what it saves.
 
 **Your account history**
 

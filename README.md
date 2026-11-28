@@ -32,6 +32,7 @@
 
     - Shaolin Sudoku
         - Privacy Policy [(link)](./legal/privacy-shaolin-sudoku.md)
+        - Terms of Service [(link)](./legal/terms-shaolin-sudoku.md)
 
     - SudokuGen
         - Privacy Policy [(link)](./legal/privacy-sudokugen.md)

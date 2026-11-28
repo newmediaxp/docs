@@ -13,57 +13,115 @@
 
 The privacy policy that you are reading can be accessed at <https://docs.newmediaxp.com/legal/privacy-shaolin-sudoku>
 
+The terms of service for Shaolin Sudoku are at <https://docs.newmediaxp.com/legal/terms-shaolin-sudoku>
+
+The privacy policy for the NMX Account, which Shaolin Sudoku uses, is at <https://docs.newmediaxp.com/legal/privacy-nmx-account>
+
 You can learn more about Shaolin Sudoku at <https://www.newmediaxp.com/blog/article/shaolin-sudoku>
 
-Last updated: 7 November 2026
+Last updated: 28 November 2026
 
 ---
 
 ## About
 
-**Shaolin Sudoku** is a sudoku game by New Media XP ("NMX", "we", "us"). This policy covers the game on every platform where we offer it: on Android, on computers, and on web game sites.
+**Shaolin Sudoku** is a sudoku game by New Media XP ("NMX", "we", "us"). This policy covers the game on every platform where we offer it: on Android, on computers (Windows and Linux), and in a browser, including on web game sites.
+
+The versions aren't all the same. Whether a version shows ads, where you buy Premium and how you sign in depend on the platform and on the store or site you got it from. The next section lists each version.
 
 NMX is an independent developer, not a registered company. You can reach us at the contact details at the end of this page.
 
 ---
 
+## Which Version You Have
+
+- **Android, from Google Play:** shows ads. Premium is bought through Google Play. Signing in is optional, with Google.
+- **Android, other versions with ads:** show ads. Premium is bought in the NMX Shop. Signing in is optional, with your NMX Account in your browser.
+- **Android, the version without ads:** no ads. Premium is bought in the NMX Shop. Signing in is optional, with your NMX Account in your browser.
+- **Windows and Linux:** no ads. Premium is bought in the NMX Shop. Signing in is optional, with your NMX Account in your browser.
+- **In a browser:** no ads. Premium is bought in the NMX Shop. Signing in is optional, with a code that you confirm on another device.
+- **On web game sites, such as CrazyGames:** the site may show its own ads. Premium isn't sold there, and the game has no NMX Account there.
+
+Settings in the game shows which kind you have. Versions with our ads have a choice about personalized ads, and the others say whether they have ads.
+
+---
+
 ## Information We Collect
 
-We don't collect personal information ourselves. The game has no account, no analytics and no crash reporting of its own, and we don't sell anything about you.
+The game has no analytics and no crash reporting, and we don't sell anything about you.
 
-Some versions show ads or sell Premium through other companies, which collect information under their own privacy policies. The sections below say which, and what.
+What reaches us is only what your NMX Account needs, if you use one: when you sign in, or when you buy Premium. The NMX Account section below explains what that is.
+
+Other companies collect information in some versions: the ad companies in the versions with ads, the store that takes your payment, and web game sites. The sections below say which, and what.
 
 ---
 
 ## What's Saved On Your Device
 
-The game saves these on your device. None of it is sent to us.
+The game saves these on your device:
 
-- **Your settings:** music, sound effects, stopwatch, theme, screen orientation and difficulty.
+- **Your settings:** music, sound effects, stopwatch, theme, screen orientation and difficulty, and, in versions with ads, your answer about personalized ads.
 - **Your current game:** the puzzle, your entries and notes, your mistakes and the time.
-- **Your records:** up to 999 finished puzzles, each with the name you type for it (up to 8 letters), the puzzle's code, difficulty, mistakes, time, result and date. Records stay on your device. There's no online leaderboard.
-- **Premium**, if you bought it, so it works without an internet connection.
+- **Your records:** up to 999 finished puzzles, each with the name you type for it (up to 8 letters), the puzzle's code, difficulty, mistakes, time, result and date. There's no online leaderboard.
+- **Premium**, if you have it, so it works without an internet connection.
 - **How many times the tutorial has been shown.**
+- **If you use an NMX Account:** what keeps the game signed in, a random ID for this install, and purchases that are waiting to be added to your account.
 
-To remove them, uninstall the game, or clear its data in your device's settings. In a browser, clear the game site's data.
+Your settings, games and records stay on your device. The game doesn't send them to us or save them to your NMX Account.
+
+To remove them, uninstall the game, or clear its data in your device's settings. In a browser, clear the site's data. This doesn't delete your NMX Account, which the next section explains how to delete.
+
+---
+
+## Your NMX Account
+
+The **NMX Account** is the account that apps by NMX share. Shaolin Sudoku uses it to keep your Premium purchase, so it can come back on your other devices. Signing in is optional, but you need to sign in to buy Premium in the NMX Shop.
+
+- **In the version from Google Play,** the game creates a guest account for you when you buy Premium, without asking you to sign in, to keep the purchase. You can sign in with Google later to use the account on other devices.
+- **In other versions,** you sign in on the NMX Account's sign-in page in your browser, or, in the browser version, with a code that you confirm on another device. That page offers several sign-in methods, such as Google, Apple, Discord and itch.io.
+- **What the game sends to the NMX Account:** a random ID that the game creates for this install (not your device's hardware ID or advertising ID), the platform (Android, Windows, Linux or the web), and, for a purchase from Google Play, Google Play's IDs for the purchase, so that we can check it with Google and add Premium to your account.
+- **What the game shows:** your NMX username, in the Premium screen.
+
+The NMX Account's privacy policy covers everything else: what the account keeps, the sign-in methods, the NMX Shop, how long we keep information, and your rights: <https://docs.newmediaxp.com/legal/privacy-nmx-account>
+
+To delete your NMX Account, go to your account page at <https://id.newmediaxp.com/account>, or email us.
 
 ---
 
 ## Premium
 
-- On Android, Premium is a one-time purchase that unlocks every theme and turns off the ads between games. Google Play takes the payment, under its own privacy policy. We never see your card or other payment details.
-- On computers, Premium is included for free.
+Premium is a one-time purchase that unlocks every theme and turns off the ads between games.
+
+- **In the version from Google Play,** Google Play takes the payment, under its own privacy policy.
+- **In other versions,** you buy Premium in the NMX Shop at <https://shop.newmediaxp.com>. Paddle, our reseller, takes the payment as the Merchant of Record, under its own privacy policy.
+- **On itch.io,** you can buy Premium on NMX's itch.io page and add it to your NMX Account.
+- **On web game sites,** Premium isn't sold.
+
+We never see your card or other payment details.
 
 ---
 
 ## Ads
 
-- **On Android**, the free version shows a full-screen ad between some games, and you can choose to watch an ad for an extra mistake. It has no banner ads. The ads come from Unity LevelPlay and the ad networks it works with.
-- **On web game sites**, such as CrazyGames, the site shows its own ads.
+**Which versions have ads:** the Android version from Google Play, and our other Android versions with ads. The Android version without ads, the versions for Windows and Linux, and the browser version show none. On web game sites, such as CrazyGames, the site shows its own ads (see Web Game Sites below).
 
-To show ads and measure them, these companies receive information from your device, such as your advertising ID, IP address, device model and operating system, and which ads you see and tap. They use it under their own privacy policies.
+**What they show:** a full-screen ad between some games, which Premium turns off, and, if you choose to watch one, an ad that gives you an extra mistake. There are no banner ads.
 
-On Android, you can reset your advertising ID or delete it, and turn off personalized ads, in your device's settings.
+**Who provides them:** Unity LevelPlay, Unity's ad service, which chooses the ad, and Unity Ads, the ad network it uses. If we add other ad networks, we'll name them here.
+
+**What they receive:** to show ads, measure them and prevent fraud, these companies receive information from your device, such as your advertising ID, IP address, device model, operating system and language, and which ads you see and tap. They use it under their own privacy policies.
+
+**Your choice about personalized ads:**
+
+- The first time you play a version with ads, the game asks whether our ad partners may use this device's data to personalize your ads.
+- **Yes:** you may see ads based on your interests.
+- **No:** you still see ads, but they aren't personalized, and the game tells the ad companies that you've opted out of the sale or sharing of your information.
+- If you close the question without answering, the game treats it as No and asks again the next time you play.
+- You can change your answer at any time in Settings.
+
+For players in the European Economic Area, the United Kingdom and places with similar laws, ads are personalized only with your consent, and you can withdraw it in Settings at any time.
+
+On Android, you can also reset or delete your advertising ID, and turn off personalized ads, in your device's settings.
 
 ---
 
@@ -72,15 +130,15 @@ On Android, you can reset your advertising ID or delete it, and turn off persona
 If you play Shaolin Sudoku on a web game site, such as CrazyGames:
 
 - the site may keep your saved game with your account on that site, if you're signed in to it;
-- the game tells the site when a puzzle ends, for example so it can show a celebration or an ad. It sends nothing about you;
-- the site's own privacy policy applies to what it does.
+- the game tells the site when you start and stop playing, and when you finish a puzzle, for example so it can show a celebration or an ad. It sends nothing about you;
+- the site's own privacy policy applies to what it does, including its ads.
 
 ---
 
 ## Puzzle Links And Codes
 
 - You can copy a puzzle's code to share it. A code holds only the puzzle, nothing about you.
-- Shaolin Sudoku's puzzle links open the puzzle in the game. On a computer, the game registers itself in your user account so that these links open in it.
+- Shaolin Sudoku's puzzle links open the puzzle in the game. On Windows and Linux, the game registers itself in your user account so that these links open in it. Signing in from your browser comes back to the game the same way.
 - Puzzle codes and links are read only on your device.
 
 ---
@@ -93,13 +151,21 @@ If you get the game from Google Play, itch.io, Game Jolt or another store or sit
 
 ## Children
 
-Shaolin Sudoku is for everyone. We don't collect personal information from anyone, including children. If you have a question about the information that ads, stores or web game sites receive from a child's device, contact us.
+Shaolin Sudoku is a game for a general audience. It isn't directed at children under 13, and we don't knowingly collect personal information from them.
+
+Children can play without signing in. Signing in to an NMX Account is for people at least 13, or older where the law in their country requires it, as the NMX Account's privacy policy explains. If a younger child plays a version with ads, answer No when the game asks about personalized ads, or choose a version without ads.
+
+If you think a child has given us personal information, contact us and we'll delete it.
 
 ---
 
 ## Your Rights
 
-We hold no information about you, so there is nothing for us to look up, correct or delete. Everything the game saves is on your device, and you can delete it yourself as described above. For information an ad company, store or web game site holds, use the choices in its privacy policy. If you have a question about your privacy, contact us.
+- **On your device:** everything the game saves there is yours to delete, as described above.
+- **Your NMX Account:** your account page shows what the account keeps and lets you delete it. The NMX Account's privacy policy explains your other rights, such as getting a copy of your information.
+- **Ads:** you can change your answer about personalized ads in Settings at any time. For information an ad company, store or web game site holds, use the choices in its privacy policy.
+
+If you have a question about your privacy, contact us. You can also complain to the data protection authority where you live.
 
 ---
 
@@ -111,8 +177,10 @@ This privacy policy may be updated from time to time. When it changes, the date 
 
 ## Privacy Policies Of These Companies
 
-- Google (Google Play): <https://policies.google.com/privacy>
-- Unity (Unity LevelPlay): <https://unity.com/legal/game-player-and-app-user-privacy-policy>
+- NMX Account: <https://docs.newmediaxp.com/legal/privacy-nmx-account>
+- Google (Google Play, Sign in with Google): <https://policies.google.com/privacy>
+- Unity (Unity LevelPlay, Unity Ads): <https://unity.com/legal/game-player-and-app-user-privacy-policy>
+- Paddle (NMX Shop): <https://www.paddle.com/legal/privacy>
 - CrazyGames: <https://www.crazygames.com/privacy-policy>
 - itch.io: <https://itch.io/docs/legal/privacy-policy>
 - Game Jolt: <https://gamejolt.com/privacy>
