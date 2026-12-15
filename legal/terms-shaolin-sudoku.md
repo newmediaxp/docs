@@ -19,20 +19,20 @@ The terms of service for the NMX Account and the NMX Shop are at <https://docs.n
 
 You can learn more about Shaolin Sudoku at <https://www.newmediaxp.com/blog/article/shaolin-sudoku>
 
-Last updated: 28 November 2026
+Last updated: 15 December 2026
 
 ---
 
 ## About
 
-These terms are an agreement between you and New Media XP ("NMX", "we", "us") about **Shaolin Sudoku**, a sudoku game. They cover the game on every platform where we offer it: on Android, on computers (Windows and Linux), and in a browser, including on web game sites.
+These terms are an agreement between you and New Media XP ("NMX", "we", "us") about **Shaolin Sudoku**, a sudoku game. They cover the game on every platform where we offer it: on Android, on iPhone and iPad, on computers (Windows and Linux), and in a browser, including on web game sites.
 
 By playing Shaolin Sudoku, you agree to these terms. If you don't agree, don't play it. If you're too young to agree to terms like these where you live, ask a parent or guardian to agree for you.
 
 These terms also apply alongside them:
 
 - **The NMX Account's terms**, if you sign in, or buy Premium in the game or in the NMX Shop: <https://docs.newmediaxp.com/legal/terms-nmx-account>. They cover your account and your purchases.
-- **The terms of the store or site you got the game from**, such as Google Play, itch.io, Game Jolt or CrazyGames.
+- **The terms of the store or site you got the game from**, such as Google Play, the App Store, itch.io, Game Jolt or CrazyGames.
 
 ---
 
@@ -41,9 +41,10 @@ These terms also apply alongside them:
 The versions of Shaolin Sudoku aren't all the same. What a version has depends on its platform and on the store or site you got it from:
 
 - Some Android versions show ads, including the one from Google Play, and one Android version has none.
+- The version for iPhone and iPad, from the App Store, shows ads.
 - The versions for Windows and Linux, and the browser version, have no ads.
 - Web game sites, such as CrazyGames, may show their own ads, and don't sell Premium.
-- Premium is bought through Google Play in the version from Google Play, and in the NMX Shop in the other versions.
+- Premium is bought through the store in the versions from Google Play and the App Store, and in the NMX Shop in the other versions.
 
 The privacy policy lists each version. Features and prices can differ between versions, stores and countries.
 
@@ -61,10 +62,10 @@ The privacy policy lists each version. Features and prices can differ between ve
 ## Premium
 
 - Premium is a one-time purchase. Today it unlocks all 14 themes, turns off the ads between games, and lets you cancel a revive without waiting. We may add more to it as the game changes.
-- **Where you buy it:** in the version from Google Play, through Google Play; in the other versions, in the NMX Shop at <https://shop.newmediaxp.com>, where Paddle, our reseller, sells it to you as the Merchant of Record. You need to sign in with your NMX Account to buy in the NMX Shop. You can also buy it on NMX's itch.io page and add it to your NMX Account.
+- **Where you buy it:** in the versions from Google Play and the App Store, through that store; in the other versions, in the NMX Shop at <https://shop.newmediaxp.com>, where Paddle, our reseller, sells it to you as the Merchant of Record. You need to sign in with your NMX Account to buy in the NMX Shop. You can also buy it on NMX's itch.io page and add it to your NMX Account.
 - **Where it works:** Premium is kept on your NMX Account, and on the device you bought it on. It works without an internet connection.
 - **How long it lasts:** for as long as we offer the game and your NMX Account exists, as the NMX Account's terms explain.
-- **Refunds:** for Google Play and itch.io, ask the store: its refund rules apply. For the NMX Shop, our refund policy applies: <https://docs.newmediaxp.com/legal/refunds-nmx-shop>.
+- **Refunds:** for Google Play, the App Store and itch.io, ask the store: its refund rules apply. For the NMX Shop, our refund policy applies: <https://docs.newmediaxp.com/legal/refunds-nmx-shop>.
 - If a purchase is refunded or charged back, Premium is removed.
 
 ---
