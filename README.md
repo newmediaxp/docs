@@ -30,6 +30,10 @@
         - Privacy Policy [(link)](./legal/privacy-pdfgen.md)
         - Terms of Service [(link)](./legal/terms-pdfgen.md)
 
+    - QRGen
+        - Privacy Policy [(link)](./legal/privacy-qrgen.md)
+        - Terms of Service [(link)](./legal/terms-qrgen.md)
+
     - Shaolin Sudoku
         - Privacy Policy [(link)](./legal/privacy-shaolin-sudoku.md)
         - Terms of Service [(link)](./legal/terms-shaolin-sudoku.md)

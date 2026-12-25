@@ -23,7 +23,7 @@ Last updated: 7 November 2026
 
 This policy covers the website of New Media XP ("NMX", "we", "us") at <https://www.newmediaxp.com>: its blog, product pages and other pages, and emails you send us.
 
-The web apps on the site, PDFGen and SudokuGen, have their own privacy policies, and so do our other apps and the NMX Account. You can find them all at <https://docs.newmediaxp.com>.
+The web apps on the site, PDFGen, SudokuGen and QRGen, have their own privacy policies, and so do our other apps and the NMX Account. You can find them all at <https://docs.newmediaxp.com>.
 
 NMX is an independent developer, not a registered company. You can reach us at the contact details at the end of this page.
 

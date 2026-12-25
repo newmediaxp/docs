@@ -19,6 +19,7 @@ Terms of service for the web apps on the website:
 
 - PDFGen: <https://docs.newmediaxp.com/legal/terms-pdfgen>
 - SudokuGen: <https://docs.newmediaxp.com/legal/terms-sudokugen>
+- QRGen: <https://docs.newmediaxp.com/legal/terms-qrgen>
 
 Last updated: 7 November 2026
 
@@ -30,7 +31,7 @@ These terms are an agreement between you and New Media XP ("NMX", "we", "us") ab
 
 By using the website, you agree to these terms. If you don't agree, don't use it. If you're too young to agree to terms like these where you live, ask a parent or guardian to agree for you.
 
-The web apps on the website, **PDFGen** and **SudokuGen**, have their own terms, and so does the NMX Account. Our other apps may have their own terms too.
+The web apps on the website, **PDFGen**, **SudokuGen** and **QRGen**, have their own terms, and so does the NMX Account. Our other apps may have their own terms too.
 
 ---
 
