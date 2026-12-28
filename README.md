@@ -23,6 +23,10 @@
         - Privacy Policy [(link)](./legal/privacy-nmx-website.md)
         - Terms of Service [(link)](./legal/terms-nmx-website.md)
 
+    - Artra
+        - Privacy Policy [(link)](./legal/privacy-artra.md)
+        - Terms of Service [(link)](./legal/terms-artra.md)
+
     - ColorTris
         - Privacy Policy [(link)](./legal/privacy-colortris.md)
 
